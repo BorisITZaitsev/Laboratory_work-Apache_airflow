@@ -125,3 +125,5 @@ cd "C:\Users\borya\Programming\Codex projects\BigData_Срез 2"
 
 - логин: `admin`
 - пароль: `admin`
+
+##MOK-данные созданы заранее
