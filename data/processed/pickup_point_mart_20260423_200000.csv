@@ -1,0 +1,7 @@
+pickup_point_id,city,district,orders_total,picked_up_orders,awaiting_pickup_orders,returned_orders,cancelled_orders,revenue_total,avg_rating,avg_storage_hours,on_time_pickup_share,sla_breach_share
+PUP-101,Moscow,Tverskoy,19,12,6,0,1,154809.02,3.95,59.63,0.2105,0.3684
+PUP-102,Moscow,Sokol,31,16,6,5,4,336735.16,3.94,59.29,0.2258,0.5806
+PUP-201,Saint Petersburg,Nevsky,30,13,12,1,4,314620.55,3.87,61.9,0.2333,0.4333
+PUP-202,Saint Petersburg,Primorsky,26,16,3,2,5,290492.33,4.12,64.35,0.3462,0.6154
+PUP-301,Kazan,Vakhitovsky,28,17,6,3,2,278739.4,3.96,54.57,0.4286,0.4286
+PUP-302,Kazan,Novo-Savinovsky,27,17,5,5,0,271660.5,3.89,70.7,0.3704,0.6296

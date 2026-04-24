@@ -1,0 +1,8 @@
+order_id,pickup_point_id,status,validation_errors
+ORD-manual__20260423T1646_final-0096,PUP-201,picked_up,promised_ready_at must be greater than created_at
+ORD-manual__20260423T1646_final-0099,PUP-201,returned,promised_ready_at must be greater than created_at
+ORD-manual__20260423T1646_final-0101,PUP-302,awaiting_pickup,promised_ready_at must be greater than created_at
+ORD-manual__20260423T1646_final-0122,PUP-301,picked_up,order_value must be positive
+ORD-manual__20260423T1646_final-0131,PUP-302,awaiting_pickup,customer_rating must be between 1 and 5
+ORD-manual__20260423T1646_final-0132,,picked_up,pickup_point_id is empty
+ORD-manual__20260423T1646_final-0159,,picked_up,pickup_point_id is empty

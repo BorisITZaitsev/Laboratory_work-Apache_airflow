@@ -1,0 +1,16 @@
+order_id,pickup_point_id,status,validation_errors
+ORD-20260423_232000-0004,,picked_up,pickup_point_id is empty
+ORD-20260423_232000-0022,PUP-301,returned,order_value must be positive
+ORD-20260423_232000-0024,PUP-201,picked_up,order_value must be positive
+ORD-20260423_232000-0046,PUP-101,awaiting_pickup,promised_ready_at must be greater than created_at
+ORD-20260423_232000-0050,PUP-102,picked_up,order_value must be positive
+ORD-20260423_232000-0069,PUP-102,picked_up,order_value must be positive
+ORD-20260423_232000-0074,,picked_up,pickup_point_id is empty
+ORD-20260423_232000-0076,PUP-102,awaiting_pickup,order_value must be positive
+ORD-20260423_232000-0086,PUP-202,picked_up,promised_ready_at must be greater than created_at
+ORD-20260423_232000-0111,PUP-202,picked_up,order_value must be positive
+ORD-20260423_232000-0123,PUP-102,awaiting_pickup,order_value must be positive
+ORD-20260423_232000-0130,PUP-101,picked_up,order_value must be positive
+ORD-20260423_232000-0139,PUP-102,picked_up,order_value must be positive
+ORD-20260423_232000-0147,,awaiting_pickup,pickup_point_id is empty
+ORD-20260423_232000-0160,PUP-301,picked_up,promised_ready_at must be greater than created_at

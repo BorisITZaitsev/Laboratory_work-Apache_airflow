@@ -1,0 +1,13 @@
+order_id,pickup_point_id,status,validation_errors
+ORD-20260423_204000-0050,PUP-201,awaiting_pickup,customer_rating must be between 1 and 5
+ORD-20260423_204000-0069,PUP-101,returned,customer_rating must be between 1 and 5
+ORD-20260423_204000-0073,PUP-201,awaiting_pickup,promised_ready_at must be greater than created_at
+ORD-20260423_204000-0089,PUP-302,awaiting_pickup,customer_rating must be between 1 and 5
+ORD-20260423_204000-0105,PUP-302,picked_up,promised_ready_at must be greater than created_at
+ORD-20260423_204000-0114,PUP-201,cancelled,promised_ready_at must be greater than created_at
+ORD-20260423_204000-0124,PUP-302,awaiting_pickup,customer_rating must be between 1 and 5
+ORD-20260423_204000-0135,PUP-302,picked_up,customer_rating must be between 1 and 5
+ORD-20260423_204000-0141,,picked_up,pickup_point_id is empty
+ORD-20260423_204000-0166,,picked_up,pickup_point_id is empty
+ORD-20260423_204000-0177,PUP-302,picked_up,order_value must be positive
+ORD-20260423_204000-0180,PUP-301,picked_up,customer_rating must be between 1 and 5
